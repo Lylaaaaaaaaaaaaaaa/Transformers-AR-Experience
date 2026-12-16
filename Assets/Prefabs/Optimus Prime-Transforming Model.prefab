@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8242259886096493588
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -9020153507301207115, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 6a35c64443cbb1644abdc0302478b446, type: 2}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.3512
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.080914
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.9204
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -6932746920124298417, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a5f4b4b9e2c72ae429a240bf5a997553, type: 2}
+    - target: {fileID: -6056687526902773520, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 26022e0e03d19b644904e5a4ee1dce40, type: 2}
+    - target: {fileID: -3203520310020969785, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: f09bb19396db477468caa6e65077d778, type: 2}
+    - target: {fileID: 919132149155446097, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_Name
+      value: Optimus Prime-Transforming Model
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}

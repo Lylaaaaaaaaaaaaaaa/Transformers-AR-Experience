@@ -26,7 +26,7 @@ public class PrefabCreator : MonoBehaviour
             Debug.Log("Tracked image detected: " + image.referenceImage.name);
             dragon = Instantiate(dragonPrefab, image.transform);
             dragon.transform.position += prefabOffset;
-            Debug.Log("Dragon created!");
+            Debug.Log("I am Optimus Prime!");
         }
     }
 }
