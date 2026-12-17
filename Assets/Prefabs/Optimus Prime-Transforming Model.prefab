@@ -80,6 +80,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Optimus Prime-Transforming Model
       objectReference: {fileID: 0}
+    - target: {fileID: 5866666021909216657, guid: 3659d240f21232f4c9ce5836d0aa07cd, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: f4290d8fd5358d341a8914faa5d6ec22, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
